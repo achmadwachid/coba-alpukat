@@ -1,0 +1,7 @@
+streamlit
+opencv-python-headless
+joblib
+numpy
+pandas
+scipy
+scikit-learn
